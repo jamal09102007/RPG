@@ -6,7 +6,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_eyeball_l_alb.png
+map_Kd basic_head_eye.png
 
 newmtl Mt_Eyeball_R
 Ns 250.000000
@@ -16,7 +16,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_eyeball_l_alb.png
+map_Kd basic_head_eye.png
 
 newmtl Mt_Eyelashes
 Ns 250.000000
@@ -26,7 +26,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_eyelashes_alb.png
+map_Kd basic_head_eyelashes.png
 
 newmtl Mt_Face_001
 Ns 250.000000
@@ -36,7 +36,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_head_alb.png
+map_Kd basic_head_face.png
 
 newmtl Mt_Hair
 Ns 250.000000
@@ -46,7 +46,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_hair_alb.png
+map_Kd basic_head_hair.png
 
 newmtl Mt_Hairband
 Ns 250.000000
@@ -56,7 +56,7 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_hair_alb.png
+map_Kd basic_head_hair.png
 
 newmtl Mt_Head
 Ns 250.000000
@@ -66,5 +66,5 @@ Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 1
-map_Kd link_head_alb.png
+map_Kd basic_head_face.png
 

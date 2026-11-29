@@ -1,5 +1,5 @@
-# Link - head only
-mtllib Link_head.mtl
+# Basic head
+mtllib basic_head.mtl
 v 0.014992 1.602539 0.141236
 v 0.013062 1.593750 0.138306
 v 0.017807 1.598633 0.137574
